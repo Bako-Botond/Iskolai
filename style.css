@@ -1,0 +1,13 @@
+h1{
+    text-align: center;
+    text-decoration: underline;
+}
+
+h2{
+    text-decoration: underline;
+}
+
+body{
+    margin: auto;
+    padding: 10px 40px 10px 40px;
+}
