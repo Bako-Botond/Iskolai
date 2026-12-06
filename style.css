@@ -1,13 +1,29 @@
 h1{
     text-align: center;
     text-decoration: underline;
+    font-size: 50px;
 }
 
 h2{
     text-decoration: underline;
+    font-size: 35px;
 }
 
 body{
     margin: auto;
-    padding: 10px 40px 10px 40px;
+    padding: 10px 100px 10px 100px;
+    background-color: lightblue;
+    font-size: 23px;
+}
+
+.gyerek{
+    width: 250px;
+}
+
+#gyerek{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 23px;
+    flex-direction: row-reverse;
 }
