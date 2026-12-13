@@ -27,14 +27,14 @@ h2{
     border-radius: 10px;
 }
 
-#gyerek{
+/* #gyerek{
     display: flex;
     align-items: center;
     gap: 15px;
     font-size: 23px;
     flex-direction: row-reverse;
     text-align: justify;
-}
+} */
 
 .goal{
     width: 300px;
@@ -49,11 +49,54 @@ h2{
     font-size: 23px;
     flex-direction: row-reverse;
     text-align: justify;
+    background-color: pink;
+    /* border-radius: 15px; */
+    margin: 0px 20px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
 }
 
-.alahuzas{
-    text-decoration: underline;
+#goal2{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 23px;
+    flex-direction: row-reverse;
+    text-align: justify;
+    background-color: pink;
+    border-radius: 0px;
+    margin: 0px 20px;
 }
+
+#goal1{
+   display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 23px;
+    flex-direction: row-reverse;
+    text-align: justify;
+    background-color: pink;
+    /* border-radius: 15px; */
+    margin: 0px 20px; 
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+#keret{
+   display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 23px;
+    flex-direction: row-reverse;
+    text-align: justify;
+    background-color: pink;
+    border-radius: 20px;
+    margin: 0px 20px; 
+}
+
+/* .alahuzas{
+    text-decoration: underline;
+} */
 
 .bekezdes{
     padding-left: 30px;
@@ -92,7 +135,7 @@ table, td, th{
 #egesz{
     margin: auto;
     padding: 10px 95px 10px 95px;
-    background-color: lightblue;
+    background-color: lightskyblue;
     font-size: 23px;
 }
 
@@ -125,3 +168,4 @@ table, td, th{
     transition: 0.3s;
     color: darkblue
 }
+
